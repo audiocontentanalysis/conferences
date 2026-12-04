@@ -190,6 +190,20 @@
   end: 2027-08-05
   sub: ML
 
+- title: ISMIR
+  year: 2027
+  id: ismir27
+  full_name: International Society for Music Information Retrieval Conference
+  link: https://ismir2027.ismir.net/call-for-papers.html
+  deadline: '2027-03-16 23:59:59'
+  abstract_deadline: '2027-03-09 23:59:59'
+  timezone: UTC-12
+  place: London, United Kingdom
+  date: September 6-10, 2027
+  start: 2027-09-06
+  end: 2027-09-10
+  sub: MU
+
 - title: ECAI
   year: 2027
   id: ecai27
