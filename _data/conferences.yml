@@ -177,6 +177,19 @@
   end: 2027-07-09
   sub: SP
 
+- title: CSME@CSEDU
+  year: 2027
+  id: csme27
+  full_name: Special Session on Computer Supported Music Education at the International Conference on Computer Supported Education
+  link: https://csedu.scitevents.org/CSME.aspx
+  deadline: '2027-02-16 23:59:59'
+  timezone: UTC-12
+  place: Rome, Italy
+  date: April 16-18, 2027
+  start: 2027-04-16
+  end: 2027-04-18
+  sub: MU
+
 - title: CoG
   year: 2027
   id: cog27
