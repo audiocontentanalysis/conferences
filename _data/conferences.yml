@@ -217,6 +217,21 @@
   end: 2027-09-10
   sub: MU
 
+- title: DAFx
+  year: 2027
+  id: dafx27
+  full_name: International Conference on Digital Audio Effects
+  link: https://dafx27.deib.polimi.it/call-for-papers
+  deadline: '2027-04-04 23:59:59'
+  abstract_deadline: '2027-03-31 23:59:59'
+  timezone: UTC-12
+  place: Cremona, Italy
+  date: August 24-27, 2027
+  start: 2027-08-24
+  end: 2027-08-27
+  sub: AU
+  note: New submissions must be registered by March 31, 2027; final paper deadline is April 4, 2027.
+
 - title: ECAI
   year: 2027
   id: ecai27
