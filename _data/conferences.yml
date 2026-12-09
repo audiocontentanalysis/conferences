@@ -1,31 +1,5 @@
 ---
 
-- title: evomusart
-  year: 2027
-  id: evomusart27
-  full_name: International Conference on Artificial Intelligence in Music, Sound, Art and Design
-  link: https://www.evostar.org/2027/evomusart/
-  deadline: '2026-11-01 23:59:59'
-  timezone: UTC-12
-  place: Mainz, Germany
-  date: March 31 - April 2, 2026
-  start: 2027-03-31
-  end: 2027-04-02
-  sub: ML
-
-- title: MMSys
-  year: 2027
-  id: mmsys27
-  full_name: ACM Multimedia Systems Conference
-  link: https://2027.acmmmsys.org/
-  deadline: '2026-11-19 23:59:59'
-  timezone: UTC+01
-  place: Ghent, Belgium
-  date: March 30 -  April 2, 2027
-  start: 2027-03-30
-  end: 2027-04-02
-  sub: SP
-
 - title: ICME
   year: 2027
   id: icme27
@@ -52,7 +26,7 @@
   start: 2027-06-07
   end: 2027-06-11
   sub: ML
-  note: Mandatory paper registration deadline on Jan 4, 2027. 
+  note: Mandatory paper registration deadline on Jan 4, 2027.
 
 - title: IJCAI
   year: 2027
@@ -82,7 +56,7 @@
   start: 2027-07-19
   end: 2027-07-24
   sub: ML
-  note: Mandatory abstract submission deadline on Jan 14, 2027. 
+  note: Mandatory abstract submission deadline on Jan 14, 2027.
 
 - title: ICML
   year: 2027
@@ -124,7 +98,7 @@
   start: 2027-06-14
   end: 2027-06-18
   sub: ML
- 
+
 - title: EUSIPCO
   year: 2027
   id: eusipco27
@@ -258,8 +232,8 @@
   start: 2027-09-19
   end: 2027-09-22
   sub: ML
-  note: Mandatory abstract submission deadline on April 14, 2027. 
- 
+  note: Mandatory abstract submission deadline on April 14, 2027.
+
 - title: ASLI
   year: 2027
   id: asli27
@@ -299,7 +273,7 @@
   start: 2026-12-06
   end: 2026-12-11
   sub: ML
-  note: Mandatory paper registration deadline on May 4, 2026. 
+  note: Mandatory paper registration deadline on May 4, 2026.
 
 - title: MMM
   year: 2027
@@ -327,7 +301,7 @@
   start: 2027-02-16
   end: 2027-02-23
   sub: ML
-  note: Mandatory paper registration deadline on July 21, 2026. 
+  note: Mandatory paper registration deadline on July 21, 2026.
 
 - title: ECIR
   year: 2027
@@ -342,7 +316,33 @@
   start: 2027-03-21
   end: 2027-03-25
   sub: ML
-  note: Mandatory abstract submission deadline on September 21, 2026.  
+  note: Mandatory abstract submission deadline on September 21, 2026.
+
+- title: MMSys
+  year: 2027
+  id: mmsys27
+  full_name: ACM Multimedia Systems Conference
+  link: https://2027.acmmmsys.org/
+  deadline: '2026-11-19 23:59:59'
+  timezone: UTC+01
+  place: Ghent, Belgium
+  date: March 30 -  April 2, 2027
+  start: 2027-03-30
+  end: 2027-04-02
+  sub: SP
+
+- title: evomusart
+  year: 2027
+  id: evomusart27
+  full_name: International Conference on Artificial Intelligence in Music, Sound, Art and Design
+  link: https://www.evostar.org/2027/evomusart/
+  deadline: '2026-11-01 23:59:59'
+  timezone: UTC-12
+  place: Mainz, Germany
+  date: March 31 - April 2, 2026
+  start: 2027-03-31
+  end: 2027-04-02
+  sub: ML
 
 - title: ICLR
   year: 2027
@@ -357,8 +357,8 @@
   start: 2027-04-26
   end: 2027-04-28
   sub: ML
-  note: Mandatory abstract submission deadline on September 11, 2026. 
-   
+  note: Mandatory abstract submission deadline on September 11, 2026.
+
 - title: ICASSP
   year: 2027
   id: icassp27
@@ -385,4 +385,4 @@
   start: 2027-08-01
   end: 2027-08-05
   sub: ML
-  note: Mandatory abstract submission deadline on July 19, 2026 (1st round). 
+  note: Mandatory abstract submission deadline on July 19, 2026 (1st round).
