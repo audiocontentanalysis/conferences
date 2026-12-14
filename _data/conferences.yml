@@ -191,6 +191,19 @@
   end: 2027-09-10
   sub: MU
 
+- title: ICANN
+  year: 2027
+  id: icann27
+  full_name: International Conference on Artificial Neural Networks
+  link: https://e-nns.org/icann2027/call-for-papers/
+  deadline: '2027-03-16 23:59:59'
+  timezone: UTC-12
+  place: Linköping, Sweden
+  date: August 24-27, 2027
+  start: 2027-08-24
+  end: 2027-08-27
+  sub: ML
+
 - title: DAFx
   year: 2027
   id: dafx27
