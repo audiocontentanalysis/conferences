@@ -204,6 +204,19 @@
   end: 2027-08-27
   sub: ML
 
+- title: SMC
+  year: 2027
+  id: smc27
+  full_name: Sound and Music Computing Conference
+  link: https://smc27.polito.it/call-for-papers/
+  deadline: '2027-03-26 23:59:59'
+  timezone: UTC-12
+  place: Turin, Italy
+  date: September 27-29, 2027
+  start: 2027-09-27
+  end: 2027-09-29
+  sub: MU
+
 - title: DAFx
   year: 2027
   id: dafx27
